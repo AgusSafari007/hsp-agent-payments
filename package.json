@@ -1,0 +1,22 @@
+{
+  "name": "hsk-track2-agent-payments",
+  "version": "0.1.0",
+  "description": "Agent-to-agent payments via the HSP Agentic Payment MCP server \u2014 HSK Chain Horizon Hackathon, Track 2",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "demo:live": "HSP_MODE=live node src/demo.js",
+    "demo:onchain": "MOCK_ONCHAIN=1 node src/demo.js",
+    "mock": "node src/mockHspServer.js",
+    "payee": "node src/payeeAgent.js",
+    "payer": "node src/payerAgent.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.17.0"
+  },
+  "private": true,
+  "type": "module"
+}
